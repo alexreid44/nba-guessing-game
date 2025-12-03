@@ -130,7 +130,7 @@ function App() {
             placeholder="Enter the player name"
             style={{ padding: '0.75rem', width: '60%', fontSize: '1rem', borderRadius: 6, border: '1px solid #bdbdbd', marginRight: '0.75rem' }}
           />
-          <button type="submit" style={{ padding: '0.75rem 1.5rem', background: '#1976d2', color: 'white', border: 'none', borderRadius: 6, fontWeight: 600, fontSize: '1rem', cursor: 'pointer' }}>Guess</button>
+          <button type="submit" style={{ padding: '0.75rem 1.5rem', background: '#9c27b0', color: 'white', border: 'none', borderRadius: 6, fontWeight: 600, fontSize: '1rem', cursor: 'pointer' }}>Guess</button>
         </form>
         {feedback && (
           <div style={{
