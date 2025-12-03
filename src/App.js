@@ -57,10 +57,10 @@ function App() {
   };
 
   const handleNext = () => {
-    setCurrentPlayer(getRandomPlayer(players));
     setGuess('');
     setFeedback('');
     setIsCorrect(null);
+    setCurrentPlayer(getRandomPlayer(players));
   };
 
   const appBgStyle = {
